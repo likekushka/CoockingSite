@@ -1,0 +1,77 @@
+.meal {
+    background-color: var(--color-gray);
+}
+
+.recipe {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "header header"
+                         "img ingredients"
+                         "info ingredients"
+                         "recipe recipe";
+
+    column-gap: 3.125rem;
+
+    @media screen and (max-width: 73.75rem) {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+.meal-header {
+    grid-area: header;
+}
+
+.meal-img {
+    grid-area: img;
+    width: 100%;
+
+    margin-bottom: 1.875rem;
+}
+
+.meal-info {
+    display: flex;
+    gap: 0.9375rem;
+
+    margin-bottom: 3.125rem;
+}
+
+.meal-ingredients {
+    grid-area: ingredients;
+
+    margin-bottom: 1.875rem;
+
+    h3 {
+        margin-bottom: 1.875rem;
+    }
+
+    ul {
+        margin: 0;
+        padding-left: 0.9375rem;
+
+        color: var(--color-green);
+
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+}
+
+.ingredient {
+    display: flex;
+    justify-content: space-between;
+
+    color: var(--color-black);
+
+    font-size: 0.9375rem;
+}
+
+.measure {
+    font-weight: 600;
+}
+
+.meal-recipe {
+    grid-area: recipe;
+
+    margin: 0;
+}

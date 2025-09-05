@@ -1,0 +1,10 @@
+.meals-list {
+    @media screen and (max-width: 75rem){
+        overflow-x: scroll;
+
+        > * {
+            width: 71.25rem;
+            justify-content: flex-start;
+        }
+    }
+}

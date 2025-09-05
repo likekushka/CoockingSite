@@ -1,0 +1,30 @@
+.footer {
+    background-color: var(--color-green);
+}
+
+.footer__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-direction: column;
+    padding-block: 3.125rem 1.875rem;
+    gap: 3.125rem;
+
+    height: 100%;
+
+    position: relative;
+}
+
+.footer__nav > ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5625rem;
+
+    padding: 0;
+}
+
+.footer__link > a {
+    color: var(--color-white);
+}

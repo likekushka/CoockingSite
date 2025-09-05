@@ -1,0 +1,12 @@
+.chips {
+    background-color: var(--color-white);
+
+    &:hover {
+        background-color: var(--color-light-gray);
+    }
+
+    &.active {
+        background-color: var(--color-light-green);
+        order: -1;
+    }
+}

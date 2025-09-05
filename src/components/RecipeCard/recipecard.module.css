@@ -1,0 +1,38 @@
+.recipe-card {
+    padding-bottom: 20px;
+
+    width: 16.25rem;
+    height: 25.625rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.5625rem;
+
+    cursor: pointer;
+}
+
+.recipe-card__image {
+    width: 100%;
+}
+
+.recipe-card__button {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    margin-top: auto;
+
+    color: var(--color-green);
+
+    &:hover {
+        transform: scale(1.02);
+    }
+
+    > * {
+        margin: 0;
+    }
+
+    svg {
+        margin-left: 0.75rem;
+    }
+}

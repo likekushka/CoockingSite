@@ -1,0 +1,9 @@
+.chips-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.625rem;
+
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2.5rem;
+}

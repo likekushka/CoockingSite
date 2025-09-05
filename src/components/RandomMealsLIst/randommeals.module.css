@@ -1,0 +1,102 @@
+.random-meals {
+    background-color: var(--color-gray);
+}
+
+.random-meals__container {
+    display: flex;
+    flex-direction: column;
+
+    min-height: 43.75rem;
+}
+
+.navigation {
+    position: relative;
+    margin-top: auto;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5625rem;
+
+    width: 100%;
+}
+
+.button_prev {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100%;
+
+    padding: 0.9375rem;
+
+    background-color: var(--color-white);
+
+    &:hover {
+        outline: 2px solid var(--color-green);
+    }
+
+    &:active {
+        outline: 2px solid var(--color-green);
+    }
+}
+
+.button_next {
+    background-color: var(--color-green);
+    color: var(--color-white);
+
+    display: flex;
+    align-items: center;
+    gap: 0.9375rem;
+
+    svg {
+        fill: var(--color-white);
+    }
+
+    &:hover {
+        background-color: var(--color-white);
+        outline: 2px solid var(--color-green);
+        color: var(--color-black);
+
+        svg {
+            fill: var(--color-green);
+        }
+    }
+
+    &:active {
+        background-color: var(--color-light-gray);
+    }
+}
+
+.page-form {
+    display: flex;
+    align-items: center;
+
+    font-size: 0.875rem;
+
+    position: absolute;
+    bottom: 0;
+    right: 0;
+
+    @media screen and (max-width: 60rem) {
+        position: static;
+
+        width: 100%;
+
+        justify-content: center;
+
+        margin-top: 1.875rem;
+    }
+}
+
+.page-input {
+    padding: 0 0.5625rem;
+
+    height: 1.6875rem;
+    width: 3.75rem;
+
+    background-color: var(--color-white);
+
+    margin: 0 0.625rem;
+}
